@@ -1,0 +1,10 @@
+.gocache/
+dist/
+*.test
+*.out
+program.json
+*-bug-bounty/
+co-out/
+etsy-out/
+run-out/
+demo/
